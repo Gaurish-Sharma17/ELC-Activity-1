@@ -6,4 +6,4 @@ This project demonstrates a basic calculator written in C.
 ## Tools Used
 - GitHub
 - ChatGPT
-- C Programming
+- C Programming 
